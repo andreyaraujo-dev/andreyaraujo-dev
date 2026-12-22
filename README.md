@@ -29,7 +29,7 @@
 
 ### 📊 Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=andreyaraujo-dev&show_icons=true&theme=dark&hide_border=true&bg_color=080A0F&title_color=70A0FF&icon_color=9D7BFF&text_color=F4F6FB" alt="GitHub stats" width="100%" />
+<img src="https://github-stats-extended-five-azure.vercel.app/api?username=andreyaraujo-dev&show_icons=true&theme=dark&hide_border=true&bg_color=080A0F&title_color=70A0FF&icon_color=9D7BFF&text_color=F4F6FB" alt="GitHub stats" width="100%" />
 
 </td>
 <td width="40%">
