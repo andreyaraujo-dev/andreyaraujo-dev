@@ -25,20 +25,9 @@
 
 <table>
 <tr>
-<td width="60%">
 
-### 📊 Stats
+<img src="https://github-stats-extended-five-azure.vercel.app/api?username=andreyaraujo-dev&timezone=America/Sao_Paulo" alt="GitHub stats" width="100%" />
 
-<img src="https://github-stats-extended-five-azure.vercel.app/api?username=andreyaraujo-dev&show_icons=true&theme=dark&hide_border=true&bg_color=080A0F&title_color=70A0FF&icon_color=9D7BFF&text_color=F4F6FB&show=contributions_last_year" alt="GitHub stats" width="100%" />
-
-</td>
-<td width="40%">
-
-### 🔥 Streak
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=andreyaraujo-dev&theme=dark&hide_border=true&background=080A0F&stroke=9D7BFF&ring=70A0FF&fire=79E6B5&currStreakLabel=70A0FF" alt="GitHub streak" width="100%" />
-
-</td>
 </tr>
 </table>
 
