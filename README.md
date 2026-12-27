@@ -26,7 +26,7 @@
 <table>
 <tr>
 
-<img src="https://github-stats-extended-five-azure.vercel.app/api?username=andreyaraujo-dev&timezone=America/Sao_Paulo" alt="GitHub stats" width="100%" />
+<img src="https://andreyaraujo-github-stats.vercel.app/api?username=andreyaraujo-dev&timezone=America/Sao_Paulo" alt="GitHub stats" width="100%" />
 
 </tr>
 </table>
